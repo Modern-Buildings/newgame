@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@fontsource/cairo/arabic-400.css";
+@import "@fontsource/cairo/arabic-600.css";
+@import "@fontsource/cairo/arabic-700.css";
+@import "@fontsource/cairo/latin-400.css";
+@import "@fontsource/cairo/latin-700.css";
+
+html, body, #root { height: 100%; margin: 0; background: #000; }
+body { font-family: "Cairo", "Segoe UI", Tahoma, system-ui, sans-serif; direction: rtl; -webkit-font-smoothing: antialiased; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+input[type="range"].radio-range { accent-color: #fbbf24; }
+.scroll-thin::-webkit-scrollbar { width: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.25); border-radius: 6px; }
